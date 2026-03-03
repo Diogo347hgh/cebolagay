@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="../CSS/style3.css">
+</head>
+<body>
+
+    <div class="caixa">
+
+        <h2>Crie sua conta pessoal</h2>
+        <p class="sub">
+            Será enviado (solicitado) uma confirmação do cadastro por e-mail.
+        </p>
+
+        <form>
+
+            <!-- Linha 1 -->
+            <div class="linha">
+                <div class="campo">
+                    <label>Seu nome</label>
+                    <input type="text">
+                </div>
+
+                <div class="campo">
+                    <label>Sobrenome</label>
+                    <input type="text">
+                </div>
+            </div>
+
+            <!-- Linha 2 -->
+            <div class="linha">
+                <div class="campo">
+                    <label>Data de nascimento</label>
+                    <input type="date">
+                </div>
+
+                <div class="campo">
+                    <label>Celular (ou Whatsapp)</label>
+                    <input type="text">
+                </div>
+            </div>
+
+            <label>CPF</label>
+            <input type="text">
+
+            <label>E-mail</label>
+            <input type="email">
+
+            <label>Digite novamente o e-mail</label>
+            <input type="email">
+
+            <!-- Senha -->
+            <div class="linha">
+                <div class="campo">
+                    <label>Senha</label>
+                    <input type="password">
+                </div>
+
+                <div class="campo">
+                    <label>Digite novamente a senha</label>
+                    <input type="password">
+                </div>
+            </div>
+
+            <!-- Checkbox notícias -->
+            <div class="check">
+                <input type="checkbox">
+                <span>Desejo receber notícias e novidades</span>
+            </div>
+
+            <!-- CAPTCHA -->
+            <div class="captcha">
+                <div class="captcha-esquerda">
+                    <input type="checkbox">
+                    <span>Não sou um robô</span>
+                </div>
+
+                <div class="captcha-direita">
+                    <img src="../img/verificação.png" alt="captcha">
+                    <p>reCAPTCHA</p>
+                </div>
+            </div>
+
+            <!-- Botões -->
+            <button class="verde">Criar Conta</button>
+            <button type="button" class="cinza">Login</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
